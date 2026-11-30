@@ -2677,7 +2677,7 @@ oereb_server:
           extract_code: Hint
 
     - code: ch.BE.GeschuetzteBotanischeObjekte
-      geometry_type: POINT
+      geometry_type: GEOMETRYCOLLECTION
       thresholds:
         length:
           limit: 1.0
