@@ -18,8 +18,8 @@ test_concurrent env:
     uv run pytest tests\test_concurrent_extracts.py --env={{env}}
 
 printup:
-    cd /d C:\Daten\prog\apache-tomcat-11.0.22\bin && startup.bat
+    cd /d C:\Daten\prog\apache-tomcat-11.0.30\bin && startup.bat
     
 printdown:
-    cd /d C:\Daten\prog\apache-tomcat-11.0.22\bin && shutdown.bat
+    cd /d C:\Daten\prog\apache-tomcat-11.0.30\bin && shutdown.bat
     

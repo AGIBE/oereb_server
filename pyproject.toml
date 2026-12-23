@@ -9,10 +9,10 @@ authors = [
     {name = "Peter Schär", email = "peter.schaer@be.ch"}
 ]
 description = "Implementierung von pyramid_oereb für den ÖREB-Kataster des Kantons Bern."
-requires-python = "==3.14.10"
+requires-python = "==3.14.11"
 dependencies = [
     # Aus den pyramid_oereb-Requirements übernommen
-    "pypdf==6.21.4",
+    "pypdf==7.2.0",
     "filetype==1.2.0",
     "geoalchemy2==0.19.0",
     "pyramid==2.1",
@@ -30,7 +30,7 @@ dependencies = [
     "geolink-formatter==2.0.8",
     "c2cwsgiutils[standard]==6.1.9",
     "gunicorn==27.0.1",
-    "pyramid-oereb==2.6.1",
+    "pyramid-oereb==2.6.2",
 ]
 
 [project.urls]
